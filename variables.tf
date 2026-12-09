@@ -97,14 +97,14 @@ variable "logs_agent_image_name" {
 variable "logs_agent_init_image_version" {
   description = "The version of the Logs agent init container image to deploy."
   type        = string
-  default     = "1.9.1@sha256:a47e9920a082d2a11e8cf1f8ff75c38b9ebb13c998ee6b836c038f1b3eec6d70" # datasource: icr.io/ibm/observe/logs-router-agent-init
+  default     = "1.9.2@sha256:ed04757ba9ef71251b3d0b35e9bb263d5008b117a0aa1e7d521f6313c149428e" # datasource: icr.io/ibm/observe/logs-router-agent-init
   nullable    = false
 }
 
 variable "logs_agent_image_version" {
   description = "The version of the Logs agent image to deploy."
   type        = string
-  default     = "1.9.1@sha256:a232cba73d7081a47f9dd2cfcf1fd829a16090857b419936e7b0b834502d503c" # datasource: icr.io/ibm/observe/logs-router-agent
+  default     = "1.9.2@sha256:781bfc76813f84e9146a7e3b8046afbe52cd20c17b57cd513dccd1f9a486ec88" # datasource: icr.io/ibm/observe/logs-router-agent
   nullable    = false
   validation {
     condition     = split("@", var.logs_agent_image_version)[0] == split("@", var.logs_agent_init_image_version)[0]
