@@ -313,7 +313,6 @@ func TestFullyConfigurableUpgradeSolution(t *testing.T) {
 }
 
 func TestRunAgentClassicKubernetes(t *testing.T) {
-	t.Skip("Classic cluster creation is not supported in regions without existing classic clusters")
 	t.Parallel()
 
 	options := setupOptions(t, "logs-agent-iks", terraformDirLogsAgentIKS)
