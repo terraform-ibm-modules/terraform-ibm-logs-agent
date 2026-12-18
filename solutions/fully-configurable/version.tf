@@ -6,7 +6,7 @@ terraform {
     # Lock DA into an exact provider version - renovate automation will keep it updated
     ibm = {
       source  = "ibm-cloud/ibm"
-      version = "2.11.0"
+      version = "2.12.0"
     }
     helm = {
       source  = "hashicorp/helm"
